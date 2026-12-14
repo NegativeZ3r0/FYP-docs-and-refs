@@ -41,4 +41,7 @@
 > 	GNN to find Potential sink points, VulPathFinder
 
 - #### [LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models](https://arxiv.org/abs/2507.16585v1)
+
 - #### [Verify Before You Fix: Agentic Execution Grounding for Trustworthy Cross-Language Code Analysis](https://arxiv.org/abs/2604.10800)
+
+- #### [Keep It Simple: Towards Accurate Vulnerability Detection for Large Code Graphs](https://arXiv.org/abs/2412.10164)
